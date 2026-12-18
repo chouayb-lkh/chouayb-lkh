@@ -1,93 +1,48 @@
-# Chouayb Kasri
+# Hi, I'm Chouayb Kasri 👋
 
-<div align="center">
+**Master's student in Intelligent Systems & Cybersecurity** at the Faculty of Sciences and Techniques of Tangier (Morocco), with a **Bachelor's degree in Software Engineering** from FST Errachidia.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;AI+%26+Recommendation+Systems;FastAPI+%7C+Python+%7C+MySQL;Building+intelligent+web+applications)](https://git.io/typing-svg)
+I'm interested in **application security, systems and network security, secure software development, and artificial intelligence**. I enjoy building practical applications and understanding how to make them more reliable and secure.
 
-</div>
+- 🔐 **Current focus:** cybersecurity, cryptography, Linux/network administration, secure web and mobile development, and database security.
+- 🧠 **Also exploring:** machine learning, intelligent systems, and IoT security.
+- 🎓 **Academic background:** Software Engineering (2026) → Intelligent Systems & Cybersecurity (ongoing, since 2026).
+- 🤝 **Community:** President and co-founder of the A2I Club at FST Tangier; former IT Club development-cell member at FST Errachidia.
 
----
+## Featured project
 
-## About Me
+### 🎬 [CINMATCH — Intelligent Movie Recommendation System](https://github.com/chouayb-lkh/CINMATCH)
 
-- **Licence Génie Logiciel** — Faculté des Sciences et Techniques, Errachidia
-- Passionate about **Artificial Intelligence**, **Machine Learning** and **Backend Development**
-- Built **CINMATCH** — an intelligent movie recommendation system using SVD + LLM
-- Looking for a **Master's program in France** (AI / Data Science / Software Engineering)
-- chouaybkasri@gmail.com
+**Final-year Software Engineering project (17/20)** developed with a teammate.
 
----
+CINMATCH is a web application that recommends movies using **SVD-based collaborative filtering** and provides natural-language explanations through an **LLM via the Groq API**.
 
-## Featured Project
+| Area | Implementation |
+| --- | --- |
+| Recommendation model | SVD collaborative filtering; RMSE **0.9329** on MovieLens 100K |
+| LLM | Groq API |
+| Backend | Python, FastAPI |
+| Database | MySQL, SQLAlchemy |
+| Frontend | HTML, CSS, JavaScript |
+| Data | MovieLens 100K and TMDB enrichment |
 
-### [CINMATCH — Intelligent Movie Recommendation System](https://github.com/chouayb-lkh/CINMATCH)
+## Skills and technologies
 
-> A full-stack web application that recommends movies using SVD collaborative filtering and generates personalized explanations using a Large Language Model (Groq / Llama 3.1).
+**Programming & web:** Python · Java · JavaScript · PHP · HTML/CSS · FastAPI · REST APIs
 
-| Feature | Details |
-|---------|---------|
-| Algorithm | SVD (Singular Value Decomposition) — RMSE: **0.9329** |
-| LLM | Groq API — llama-3.1-8b-instant |
-| Backend | FastAPI (Python) + JWT Authentication |
-| Database | MySQL + SQLAlchemy |
-| Frontend | HTML / CSS / JavaScript (8 pages) |
-| Dataset | MovieLens 100K + TMDB API (2,519 movies) |
+**Databases & tools:** MySQL · Oracle SQL · SQLAlchemy · Git · GitHub · VS Code
 
----
+**AI & data:** SVD · scikit-learn · NumPy · pandas · LLM integration
 
-## Tech Stack
+**Cybersecurity & systems (currently studying):** Cryptography · Linux administration · Network services · Database security · Secure web/mobile development · IoT security
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Learning and development
 
-### Frameworks & Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white)
+- **Master's program:** Intelligent Systems & Cybersecurity — FST Tangier (in progress)
+- **Online course completed:** *Supervised Machine Learning: Regression and Classification* — DeepLearning.AI / Stanford Online via Coursera (2026)
+- **Interests:** Application security, security architecture, secure software engineering, and the intersection of AI and cybersecurity
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+## Connect
 
-### AI & Machine Learning
-![SVD](https://img.shields.io/badge/SVD-Collaborative_Filtering-7C3AED?style=for-the-badge&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-Groq_llama3.1-FF6B35?style=for-the-badge&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### Networking & Architecture
-![TCP/IP](https://img.shields.io/badge/TCP/IP-Networking-0052CC?style=for-the-badge&logoColor=white)
-![UML](https://img.shields.io/badge/UML-Modeling-02569B?style=for-the-badge&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-API-009688?style=for-the-badge&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=chouayb-lkh&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## Contact
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chouayb-kasri-4224b1411)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chouaybkasri@gmail.com)
-
-</div>
+- [LinkedIn](https://www.linkedin.com/in/chouayb-kasri-4224b1411/)
+- [GitHub](https://github.com/chouayb-lkh)
